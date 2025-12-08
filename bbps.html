@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBPS SMP | Minecraft Server</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff0080, #ffae00, #00eaff, #8b00ff);
+            background-size: 400% 400%;
+            animation: brightBG 10s infinite alternate;
+            color: white;
+            text-align: center;
+        }
+
+        @keyframes brightBG {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 100% 100%; }
+        }
+
+        header {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-shadow: 0 0 25px rgba(255,255,255,1);
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            opacity: 0.95;
+            text-shadow: 0 0 10px rgba(255,255,255,0.5);
+        }
+
+        .ip-box {
+            margin: 30px auto;
+            padding: 15px 25px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 12px;
+            backdrop-filter: blur(6px);
+            width: fit-content;
+            font-size: 1.3rem;
+            border: 2px solid rgba(255,255,255,0.7);
+            box-shadow: 0 0 25px white;
+            transition: 0.3s;
+        }
+
+        .ip-box:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 35px #ffffff;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            color: white;
+            background: linear-gradient(90deg, #ff0080, #00eaff);
+            font-weight: 600;
+            transition: 0.3s;
+            box-shadow: 0 0 20px #ffffff;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px #ffffff;
+        }
+
+        .section {
+            margin-top: 60px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 85%;
+            max-width: 700px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 15px;
+            background: rgba(255,255,255,0.25);
+            border: 2px solid white;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 25px rgba(255,255,255,0.8);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 35px white;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 1rem;
+            opacity: 0.9;
+            text-shadow: 0 0 10px white;
+        }
+
+        /* NEW — FORM DESIGN */
+        .form-container {
+            width: 90%;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.25);
+            backdrop-filter: blur(12px);
+            border: 2px solid rgba(255,255,255,0.7);
+            box-shadow: 0 0 25px rgba(255,255,255,0.7);
+            animation: glowPulse 4s infinite alternate;
+        }
+
+        @keyframes glowPulse {
+            from { box-shadow: 0 0 15px white; }
+            to { box-shadow: 0 0 35px white; }
+        }
+
+        .vote-form label {
+            display: block;
+            font-size: 1.2rem;
+            margin-top: 12px;
+            margin-bottom: 5px;
+            text-shadow: 0 0 10px white;
+        }
+
+        .input-box, .textarea-box {
+            width: 100%;
+            padding: 14px;
+            border-radius: 12px;
+            border: none;
+            font-size: 1rem;
+            outline: none;
+            margin-bottom: 12px;
+            background: rgba(255,255,255,0.3);
+            backdrop-filter: blur(10px);
+            color: black;
+            font-weight: 600;
+            box-shadow: 0 0 12px rgba(255,255,255,0.7);
+        }
+
+        .textarea-box {
+            height: 120px;
+            resize: none;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 1.3rem;
+            border: none;
+            cursor: pointer;
+            background: linear-gradient(90deg, #ff0080, #00eaff);
+            color: white;
+            font-weight: 700;
+            box-shadow: 0 0 25px white;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 35px white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>BBPS SMP</h1>
+        <h2>Bright • Powerful • Ultimate Minecraft Survival</h2>
+
+        <div class="ip-box">
+            ⭐ Server IP: <b>BBPSSMP-S4.aternos.me</b>
+        </div>
+
+        <button onclick="copyIP()">Copy Server IP</button>
+    </header>
+
+    <div class="section">
+        <h2>✨ Why Join BBPS SMP?</h2>
+
+        <div class="card">
+            <h3>🎮 24/7 Online</h3>
+            <p>The server stays online all the time—play whenever you want!</p>
+        </div>
+
+        <div class="card">
+            <h3>🔊 Supported with Voice Chat</h3>
+            <p>Fully compatible with Simple Voice Chat mod for real talking.</p>
+        </div>
+
+        <div class="card">
+            <h3>✔ Premium + Cracked Support</h3>
+            <p>Everyone can join — cracked and premium players both supported.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Bright, Colorful & Fun SMP</h3>
+            <p>Friendly players, cool events, safe community.</p>
+        </div>
+    </div>
+
+    <!-- NEW IMPROVED FORM -->
+    <section id="vote">
+        <h2 class="section-title" style="margin-top:50px;font-size:2rem;text-shadow:0 0 15px white;">
+            📩 Suggest Next Video
+        </h2>
+
+        <div class="form-container">
+            <form action="https://api.web3forms.com/submit" method="POST" class="vote-form">
+                <input type="hidden" name="access_key" value="e41fb0de-b185-4dfb-a27c-cc0864d18ad2">
+
+                <label><b>Your Name:</b></label>
+                <input type="text" name="real_name" class="input-box" placeholder="Enter your name" required>
+
+                <label><b>Your Game Username:</b></label>
+                <input type="text" name="ign" class="input-box" placeholder="Enter your IGN" required>
+
+                <label><b>Your Comment:</b></label>
+                <textarea name="message" class="textarea-box" placeholder="Write your comment..." required></textarea>
+
+                <button class="submit-btn" type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        Made with ❤️ by the BBPS SMP Community
+    </footer>
+
+    <script>
+        function copyIP() {
+            navigator.clipboard.writeText("BBPSSMP-S4.aternos.me");
+            alert("Server IP copied!");
+        }
+    </script>
+
+</body>
+</html>
